@@ -27,7 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['learninglogproject-nafb.onrender.com',
                  '127.0.0.1',
-                 'https://learninglogproject-2.onrender.com/',]
+                 'learninglogproject-2.onrender.com',]
 
 
 # Application definition
