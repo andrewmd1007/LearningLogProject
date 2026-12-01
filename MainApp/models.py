@@ -24,3 +24,4 @@ class Entry(models.Model):
 
 
     #random comment to test git
+    #random comment again
